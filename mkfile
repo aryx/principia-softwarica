@@ -17,7 +17,7 @@ LIBS=\
  generators/lex/liblex\
  debuggers/libmach\
  # used by networking/ip, aux/vga/db, etc.\
- database/libndb\
+ databases/libndb\
 
 #TODO: 
 # - lib_audio (empty)
@@ -33,7 +33,7 @@ PROGRAMS=\
  linkers\
  compilers\
  generators\
- machine\
+ machines\
  APE/pcc\
  \
  shells\
@@ -182,7 +182,7 @@ everything:V:
 LPDIRS=\
  docs/principia \
  kernel shells lib_core\
- assemblers linkers compilers machine generators languages \
+ assemblers linkers compilers machines generators languages \
  editors builders debuggers profilers version_control \
  lib_graphics windows lib_gui \
  networking browsers \
